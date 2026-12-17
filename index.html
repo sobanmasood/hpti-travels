@@ -36,5 +36,9 @@
   <iframe id="app" title="HPTI TRAVELS" allow="clipboard-write"
     src="https://script.google.com/macros/s/AKfycbzL0UGsl2nUr8MCWbUiDpRHCJYGA4HKW_hPDLtDhz_GkKsifOfkYle64HMor0CrDD9GpQ/exec"
     onload="this.classList.add('ready'); setTimeout(function(){ document.getElementById('splash').style.display='none'; }, 250);"></iframe>
+  <script>
+    // pass ?partner=Name (a partner's personal page) through to the app
+    if (location.search) { var f = document.getElementById('app'); f.src = f.src.split('?')[0] + location.search; }
+  </script>
 </body>
 </html>
